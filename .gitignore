@@ -38,4 +38,7 @@ out/
 *.orig
 
 .vercel
-config.bat
+
+# Local environment files hold secrets
+.env
+.env*.local
